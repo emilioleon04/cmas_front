@@ -1,0 +1,47 @@
+.container {
+  min-height: 100vh;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.content {
+  text-align: center;
+  max-width: 393px;
+  margin: 0 auto;
+}
+
+.spinner {
+  margin-bottom: 32px;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: normal;
+  color: #013046;
+  letter-spacing: -0.52px;
+  margin-bottom: 16px;
+}
+
+.description {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 12px;
+  line-height: normal;
+  color: #026795;
+  letter-spacing: -0.24px;
+}

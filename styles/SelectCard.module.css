@@ -1,0 +1,148 @@
+.container {
+  padding: 24px;
+  height: 100vh;
+  background-color: #FFFFFF;
+  position: relative;
+  max-width: 393px;
+  margin: 0 auto;
+}
+
+.backButton {
+  position: absolute;
+  left: 8.14%;
+  top: 20px;
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: normal;
+  text-align: center;
+  color: #013046;
+  letter-spacing: -0.52px;
+  margin-top: 74px;
+}
+
+.subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 17px;
+  line-height: normal;
+  color: #026795;
+  letter-spacing: -0.34px;
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+
+.cardList {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 17px;
+}
+
+.cardButton {
+  width: 100%;
+  padding: 16px;
+  background-color: #E6F3F9;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0px 4px 3px 0px rgba(1,48,70,0.3);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cardButton:hover {
+  background-color: #025277;
+}
+
+.cardContent {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.cardIcon {
+  width: 40px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardInfo {
+  flex: 1;
+  text-align: left;
+}
+
+.cardAlias {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #025277;
+  margin-bottom: 4px;
+}
+
+.cardNumber {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #013046;
+}
+
+.addCardButton {
+  width: 100%;
+  padding: 16px;
+  background-color: #E6F3F9;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0px 4px 3px 0px rgba(1,48,70,0.3);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.addCardContent {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.addCardIcon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.addCardText {
+  flex: 1;
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 17px;
+  line-height: normal;
+  color: #013046;
+  letter-spacing: -0.34px;
+}
+
+.chevronIcon {
+  width: 12px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,147 @@
+.container {
+  background-color: #FFFFFF;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logoContainer {
+  position: relative;
+  width: 360px;
+  height: 143px;
+  margin-top: 93px;
+  margin-bottom: 61px;
+}
+
+.logoImage {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.logoLetters {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.form {
+  width: 100%;
+  max-width: 361px;
+}
+
+.inputGroup {
+  margin-bottom: 29px;
+}
+
+.passwordContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  border: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: rgba(153, 153, 153, 0.8);
+  padding: 2px 0;
+  background: transparent;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.inputLine {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(153, 153, 153, 1);
+  margin-top: 3px;
+}
+
+.showPasswordButton {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.forgotPassword {
+  color: #0093D8;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  margin-left: auto;
+  display: block;
+  margin-bottom: 78px;
+}
+
+.loginButton {
+  width: 100%;
+  height: 50px;
+  background-color: #005882;
+  border: none;
+  border-radius: 13px;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 74px;
+}
+
+.socialLogin {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.socialLogin p {
+  color: #00334C;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 23px;
+}
+
+.socialButtons {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+
+.socialButton {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.registerLink {
+  width: 100%;
+  text-align: center;
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #00334C;
+}
+
+.registerText {
+  color: #0093D8;
+}

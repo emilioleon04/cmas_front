@@ -1,0 +1,13 @@
+# Archivo card-preview.png
+
+Este archivo debe ser una imagen PNG que muestre el reverso de una tarjeta de crédito para la vista previa. La imagen debe tener las siguientes especificaciones:
+
+- Dimensiones: 349.92px x 221.51px
+- Formato: PNG
+- Características:
+  - Fondo degradado azul (#E6F3F9 a más oscuro)
+  - Panel de firma en el reverso
+  - Ubicación del CVV resaltada
+  - Aspecto realista de tarjeta de crédito
+
+Por favor, reemplaza este archivo con una imagen real que cumpla estas especificaciones.

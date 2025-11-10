@@ -1,0 +1,11 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/saldo": "pages/saldo.js",
+  "/login": "pages/login.js",
+  "/payment/select-card": "pages/payment/select-card.js",
+  "/payment/processing": "pages/payment/processing.js",
+  "/payment/success": "pages/payment/success.js",
+  "/payment/cvv": "pages/payment/cvv.js"
+}

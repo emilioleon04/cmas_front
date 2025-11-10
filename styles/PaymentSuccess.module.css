@@ -1,0 +1,84 @@
+.container {
+  height: 100vh;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  width: 100%;
+  max-width: 320px;
+}
+
+.successIcon {
+  animation: scaleIn 0.5s ease;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1A1A1A;
+}
+
+.description {
+  font-size: 14px;
+  color: #4A4A4A;
+  margin-bottom: 8px;
+}
+
+.amountContainer {
+  background-color: #F5F8FF;
+  padding: 16px;
+  border-radius: 12px;
+  width: 100%;
+}
+
+.amountLabel {
+  font-size: 14px;
+  color: #4A4A4A;
+  margin-bottom: 4px;
+}
+
+.amount {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1A1A1A;
+}
+
+.finishButton {
+  width: 100%;
+  height: 48px;
+  background-color: #0066FF;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 16px;
+}
+
+.finishButton:hover {
+  background-color: #0052CC;
+}
+
+.finishButton:active {
+  background-color: #004099;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
